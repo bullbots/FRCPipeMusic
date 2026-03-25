@@ -1,0 +1,16 @@
+FRCPipeMusic - Installation & Startup Instructions
+====================================================
+
+1. Copy the "dist\FRCPipeMusic.exe" file to wherever you want it on the target computer.
+
+2. To run on startup automatically:
+   a. Press Win+R, type:  shell:startup  and press Enter.
+   b. Right-click in the folder that opens and select New > Shortcut.
+   c. Browse to FRCPipeMusic.exe and finish the wizard.
+   d. The app will now launch silently every time the computer starts.
+
+3. The computer must be on the FRC network (connected to the robot's radio)
+   for NetworkTables to connect at 10.18.91.2.
+
+4. When SmartDashboard "Turret In Trench" becomes True, the Mario pipe
+   sound will play through the computer's speakers.
